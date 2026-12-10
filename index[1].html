@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayyappan PM — Digital Marketing & SEO Specialist in Kerala, India. Services in SEO, SMM, SEM, WordPress, HTML Web Design, and Poster Design." />
+  <title>Ayyappan PM | Digital Marketing &amp; SEO Portfolio</title>
+
+  <!-- Google Fonts: Cinzel (Display), Plus Jakarta Sans (Body), JetBrains Mono (Accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Separate Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Glow -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ==================== 1. HEADER ==================== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Ayyappan PM Home">
+        <span class="brand-monogram">AP</span>
+        <span class="brand-text">Ayyappan PM</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#tools" class="nav-link">Tools</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="social-links" aria-label="Social Media">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+
+        <a href="#contact" class="btn btn-sm btn-gold hide-mobile">Hire Me</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Off-Canvas Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="brand-text">Ayyappan PM</span>
+      <button class="drawer-close" id="drawerClose" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+      <li><a href="#services" class="mobile-nav-link">Services</a></li>
+      <li><a href="#portfolio" class="mobile-nav-link">Portfolio</a></li>
+      <li><a href="#tools" class="mobile-nav-link">Tools</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+      <li><a href="#achievements" class="mobile-nav-link">Achievements</a></li>
+      <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <a href="https://wa.me/917907916742" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-full">WhatsApp: +91 79079 16742</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ==================== 2. HERO ==================== -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Based in Kerala, India &bull; Available for Freelance</span>
+          </div>
+
+          <h1 class="hero-title">
+            Turning Search Intent Into <span class="text-gradient">Measurable Brand Growth</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Ayyappan PM</strong>, a Digital Marketing &amp; SEO Specialist crafting high-ranking web content, targeted Meta &amp; Google ad campaigns, WordPress experiences, and scroll-stopping visual creatives.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#portfolio" class="btn btn-gold">
+              <span>Explore My Works</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="https://wa.me/917907916742" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-label">Core Focus</span>
+              <span class="highlight-value">SEO &bull; SMM &bull; SEM</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label">Education</span>
+              <span class="highlight-value">BBA, Manipal University Jaipur</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label">Web &amp; Design</span>
+              <span class="highlight-value">WordPress &bull; HTML/CSS &bull; Posters</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1" aria-hidden="true">
+          <div class="visual-frame">
+            <div class="orbit-ring orbit-1"></div>
+            <div class="orbit-ring orbit-2"></div>
+            <div class="center-emblem">
+              <span class="emblem-tag">DIGITAL STRATEGIST</span>
+              <span class="emblem-name">AYYAPPAN</span>
+              <span class="emblem-sub">SEO &bull; ADS &bull; WEB</span>
+            </div>
+            <div class="floating-pill pill-top">On-Page Yoast SEO</div>
+            <div class="floating-pill pill-right">Meta &amp; Google Ads</div>
+            <div class="floating-pill pill-bottom">WordPress &amp; HTML</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SERVICES ==================== -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">What I Do</span>
+          <h2 class="section-title">Services Built for Visibility &amp; Conversion</h2>
+          <p class="section-desc">End-to-end digital marketing and web execution tailored for growing brands, local businesses, and B2B product catalogs.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <span class="service-index">01</span>
+            <h3>Search Engine Optimization (SEO)</h3>
+            <p>Technical on-page Yoast SEO, H1/heading hierarchy, URL slug refinement, keyword research, monthly search volume analysis, and structured FAQ optimization.</p>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </div>
+            <span class="service-index">02</span>
+            <h3>Social Media Marketing (SMM)</h3>
+            <p>Content calendars, Instagram Reels storyboarding, 9:16 vertical video sequencing, and audience engagement strategies that build authentic brand recall.</p>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <span class="service-index">03</span>
+            <h3>Search &amp; Social Ads (SEM)</h3>
+            <p>Targeted Meta Ads and Google Search campaigns built around buyer-intent keywords, clean ad copy, and conversion-focused landing experiences.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <span class="service-index">04</span>
+            <h3>WordPress &amp; HTML Web Design</h3>
+            <p>Responsive, fast-loading websites using WordPress or custom HTML, CSS, and JavaScript—structured for clean UX and search engine crawlability.</p>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <span class="service-index">05</span>
+            <h3>Poster &amp; Campaign Creatives</h3>
+            <p>High-contrast promotional posters, product catalog visuals, and social media graphics designed to match brand identity and boost click-throughs.</p>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <span class="service-index">06</span>
+            <h3>SEO Audits &amp; Sheet Workflows</h3>
+            <p>Organized URL audits, task tracking, and multi-brand product catalog spreadsheets in Google Sheets for transparent, repeatable team execution.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PORTFOLIO ("MY WORKS") ==================== -->
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">My Works</span>
+          <h2 class="section-title">Selected Projects &amp; Campaigns</h2>
+          <p class="section-desc">Explore real client work across SEO, Social Media Marketing, Paid Search/Meta Ads, and Creative Design.</p>
+        </div>
+
+        <!-- 4 Filter Tabs -->
+        <div class="portfolio-tabs reveal" role="tablist" aria-label="Portfolio Categories">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="seo">SEO</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="smm">SMM</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="sem">SEM</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="posters">Poster Designs</button>
+        </div>
+
+        <!-- Tab 1: SEO (4 Cards) -->
+        <div class="portfolio-panel active" id="tab-seo" role="tabpanel">
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-thumb thumb-gold">
+                <span class="work-tag">On-Page &amp; Catalog SEO</span>
+                <h4>Giltech Mizpah</h4>
+              </div>
+              <div class="work-body">
+                <h3>giltechmizpah.com Machinery SEO</h3>
+                <p>Managed Yoast SEO optimization, H1 consistency, URL slug refinement, technical specs, and FAQs across Gobbler, Antiva, Avanti, Sepack, Mizpah &amp; KM catalogs.</p>
+                <span class="work-meta">WordPress &bull; Yoast SEO &bull; B2B</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-teal">
+                <span class="work-tag">Keyword Research</span>
+                <h4>Beauty Village</h4>
+              </div>
+              <div class="work-body">
+                <h3>beautyvillageaccessories.com</h3>
+                <p>Conducted niche keyword research, monthly search volume analysis, and search-intent blog ideation to capture organic retail traffic.</p>
+                <span class="work-meta">Keyword Mapping &bull; Blog Strategy</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-slate">
+                <span class="work-tag">Search Strategy</span>
+                <h4>DigitalX Kochi</h4>
+              </div>
+              <div class="work-body">
+                <h3>digitalxkochi.com SEO &amp; Content</h3>
+                <p>Developed local and service-focused keyword clusters, competitor gap analysis, and editorial content topics for regional visibility.</p>
+                <span class="work-meta">Local SEO &bull; Content Ideation</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-amber">
+                <span class="work-tag">Education SEO</span>
+                <h4>IIDM Group</h4>
+              </div>
+              <div class="work-body">
+                <h3>iidmgroup.com Keyword Audits</h3>
+                <p>Structured search volume spreadsheets, URL audit trackers, and course-oriented blog outlines to strengthen organic discovery.</p>
+                <span class="work-meta">Google Sheets &bull; Search Volume</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: SMM (4 Cards) -->
+        <div class="portfolio-panel" id="tab-smm" role="tabpanel" hidden>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-thumb thumb-gold">
+                <span class="work-tag">Reels Storyboard</span>
+                <h4>Minnal Veeran</h4>
+              </div>
+              <div class="work-body">
+                <h3>Original Malayalam Superhero Reel</h3>
+                <p>Created AI-assisted video storyboards and stitched multi-clip 9:16 vertical sequences into a 25–35 second high-retention Instagram Reel.</p>
+                <span class="work-meta">9:16 Vertical &bull; Storyboarding</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-teal">
+                <span class="work-tag">Narrative Reels</span>
+                <h4>Kerala Visual Stories</h4>
+              </div>
+              <div class="work-body">
+                <h3>Kerala-Set Romantic Short Series</h3>
+                <p>Planned scene-by-scene pacing, visual continuity, and audio-synced edits for engaging regional storytelling on Instagram.</p>
+                <span class="work-meta">Video Editing &bull; Audience Retention</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-slate">
+                <span class="work-tag">Brand Socials</span>
+                <h4>Product Spotlight Reels</h4>
+              </div>
+              <div class="work-body">
+                <h3>Packaging &amp; Office Tech Clips</h3>
+                <p>Transformed technical machinery features into concise, benefit-led social media posts and product demonstration hooks.</p>
+                <span class="work-meta">B2B Social &bull; Hook Scripting</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-amber">
+                <span class="work-tag">Content Calendar</span>
+                <h4>Studio Social Presence</h4>
+              </div>
+              <div class="work-body">
+                <h3>Photography Studio Feed Strategy</h3>
+                <p>Curated wedding and model portfolio showcase formats, hashtag sets, and consistent posting rhythms for local client inquiries.</p>
+                <span class="work-meta">Instagram Growth &bull; Copywriting</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: SEM (4 Cards) -->
+        <div class="portfolio-panel" id="tab-sem" role="tabpanel" hidden>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-thumb thumb-gold">
+                <span class="work-tag">Meta Ads</span>
+                <h4>Lead Gen Funnel</h4>
+              </div>
+              <div class="work-body">
+                <h3>Local Service Meta Ad Campaigns</h3>
+                <p>Built audience targeting, creative variations, and direct WhatsApp-click ad funnels for service businesses in Kerala.</p>
+                <span class="work-meta">Meta Ads Manager &bull; WhatsApp CTA</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-teal">
+                <span class="work-tag">Google Search</span>
+                <h4>High-Intent Keywords</h4>
+              </div>
+              <div class="work-body">
+                <h3>B2B Machinery Search Campaigns</h3>
+                <p>Structured commercial-intent keyword groups and negative keyword lists to focus ad spend on qualified buyer searches.</p>
+                <span class="work-meta">Google Ads &bull; Search Intent</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-slate">
+                <span class="work-tag">Landing UX</span>
+                <h4>Edwin Studio Web</h4>
+              </div>
+              <div class="work-body">
+                <h3>Edwin Studio Alappuzha Website</h3>
+                <p>Designed and built a clean 2-page responsive HTML website for a wedding and model photography studio in Alappuzha.</p>
+                <span class="work-meta">HTML/CSS &bull; Conversion Layout</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-amber">
+                <span class="work-tag">Tracking &amp; Audits</span>
+                <h4>Campaign Workflows</h4>
+              </div>
+              <div class="work-body">
+                <h3>Ad Copy &amp; URL Audit System</h3>
+                <p>Maintained structured Google Sheets trackers aligning ad headlines, destination URLs, and landing page H1s for higher Quality Scores.</p>
+                <span class="work-meta">Google Sheets &bull; QA Tracking</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 4: Poster Designs (4 Cards) -->
+        <div class="portfolio-panel" id="tab-posters" role="tabpanel" hidden>
+          <div class="portfolio-grid">
+            <article class="work-card">
+              <div class="work-thumb thumb-gold">
+                <span class="work-tag">Product Poster</span>
+                <h4>Machinery Launch</h4>
+              </div>
+              <div class="work-body">
+                <h3>Industrial Equipment Promo Cards</h3>
+                <p>Clean spec-driven promotional posters highlighting key features for packaging and office machinery brands.</p>
+                <span class="work-meta">Visual Hierarchy &bull; B2B Creative</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-teal">
+                <span class="work-tag">Event Creative</span>
+                <h4>Studio Showcase</h4>
+              </div>
+              <div class="work-body">
+                <h3>Wedding &amp; Model Shoot Flyers</h3>
+                <p>Editorial-style typography and warm color grading tailored for photography studio promotions and seasonal bookings.</p>
+                <span class="work-meta">Editorial Layout &bull; Typography</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-slate">
+                <span class="work-tag">Social Carousel</span>
+                <h4>SEO Tips Series</h4>
+              </div>
+              <div class="work-body">
+                <h3>Educational Carousel Templates</h3>
+                <p>Multi-slide swipeable graphics breaking down on-page SEO, keyword research, and digital marketing fundamentals.</p>
+                <span class="work-meta">Instagram Carousel &bull; Branding</span>
+              </div>
+            </article>
+
+            <article class="work-card">
+              <div class="work-thumb thumb-amber">
+                <span class="work-tag">Ad Creative</span>
+                <h4>Offer Banners</h4>
+              </div>
+              <div class="work-body">
+                <h3>High-Contrast Meta Ad Graphics</h3>
+                <p>Scroll-stopping square and vertical ad creatives engineered for mobile legibility and clear call-to-action focus.</p>
+                <span class="work-meta">Mobile-First &bull; Paid Social</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. TOOLS (8-TOOL AUTO MARQUEE) ==================== -->
+    <section class="tools section" id="tools">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Tech &amp; Marketing Stack</span>
+          <h2 class="section-title">Tools I Work With Daily</h2>
+        </div>
+      </div>
+
+      <div class="marquee-wrapper" aria-label="Marketing and web tools marquee">
+        <div class="marquee-track">
+          <!-- Set 1 (8 Tools) -->
+          <div class="tool-pill"><span class="tool-dot"></span>Yoast SEO</div>
+          <div class="tool-pill"><span class="tool-dot"></span>Google Search Console</div>
+          <div class="tool-pill"><span class="tool-dot"></span>Google Analytics</div>
+          <div class="tool-pill"><span class="tool-dot"></span>WordPress</div>
+          <div class="tool-pill"><span class="tool-dot"></span>Meta Ads Manager</div>
+          <div class="tool-pill"><span class="tool-dot"></span>Google Sheets</div>
+          <div class="tool-pill"><span class="tool-dot"></span>HTML5 / CSS3 / JS</div>
+          <div class="tool-pill"><span class="tool-dot"></span>Canva &amp; Video Editors</div>
+
+          <!-- Duplicate Set for Seamless Infinite Scroll -->
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>Yoast SEO</div>
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>Google Search Console</div>
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>Google Analytics</div>
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>WordPress</div>
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>Meta Ads Manager</div>
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>Google Sheets</div>
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>HTML5 / CSS3 / JS</div>
+          <div class="tool-pill" aria-hidden="true"><span class="tool-dot"></span>Canva &amp; Video Editors</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. TESTIMONIALS (6-REVIEW AUTO CAROUSEL) ==================== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Client Feedback</span>
+          <h2 class="section-title">What Collaborators Say</h2>
+        </div>
+
+        <div class="carousel-container reveal">
+          <div class="carousel-viewport" id="testimonialViewport">
+            <div class="carousel-track" id="testimonialTrack">
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">"Ayyappan brought real structure to our machinery catalog pages—cleaning up H1s, URL slugs, and technical FAQs across multiple product lines."</p>
+                <div class="author">
+                  <span class="author-name">B2B Machinery Client</span>
+                  <span class="author-role">On-Page &amp; Catalog SEO</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">"Our 2-page photography studio website came together cleanly and fast. Visitors can browse our work and reach out on mobile without friction."</p>
+                <div class="author">
+                  <span class="author-name">Edwin Studio</span>
+                  <span class="author-role">Alappuzha &bull; HTML Web Design</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">"The keyword research and monthly search volume breakdown gave our blog team clear, actionable topics instead of guesswork."</p>
+                <div class="author">
+                  <span class="author-name">E-Commerce &amp; Retail Partner</span>
+                  <span class="author-role">Keyword &amp; Blog Strategy</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">"His Google Sheets audit trackers made it effortless for our team to see which URLs were optimized and what tasks were next."</p>
+                <div class="author">
+                  <span class="author-name">Digital Agency Team</span>
+                  <span class="author-role">SEO Workflow Management</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">"Creative Reels storyboarding and crisp poster visuals helped our social posts stand out while staying aligned with our brand tone."</p>
+                <div class="author">
+                  <span class="author-name">Creative Campaign Client</span>
+                  <span class="author-role">SMM &amp; Poster Design</span>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p class="quote">"Reliable communication, quick turnaround on WordPress updates, and practical Meta Ads setup geared toward real WhatsApp inquiries."</p>
+                <div class="author">
+                  <span class="author-name">Local Business Owner</span>
+                  <span class="author-role">WordPress &amp; Meta Ads</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn" id="prevTestimonial" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <div class="carousel-dots" id="testimonialDots" role="tablist" aria-label="Testimonial slides"></div>
+            <button class="carousel-btn" id="nextTestimonial" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. ACHIEVEMENTS (6 CARDS, 3-COL GRID, NO CTA BUTTONS) ==================== -->
+    <section class="achievements section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Milestones &amp; Credentials</span>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <span class="ach-year">2026 &ndash; Present</span>
+            <h3>BBA in Business Management</h3>
+            <p>Pursuing a remote Bachelor's degree in Business Management at Manipal University Jaipur (MUJ), bridging marketing execution with business strategy.</p>
+          </article>
+
+          <article class="achievement-card reveal delay-1">
+            <span class="ach-year">6+ Product Brands</span>
+            <h3>Multi-Brand Catalog SEO</h3>
+            <p>Executed Yoast SEO, H1 alignment, and technical FAQ structuring for Gobbler, Antiva, Avanti, Sepack, Mizpah, and KM on giltechmizpah.com.</p>
+          </article>
+
+          <article class="achievement-card reveal delay-2">
+            <span class="ach-year">Web Delivery</span>
+            <h3>Edwin Studio Website Launch</h3>
+            <p>Designed and delivered a responsive 2-page HTML website for Edwin Studio, a wedding and model photography studio in Alappuzha.</p>
+          </article>
+
+          <article class="achievement-card reveal">
+            <span class="ach-year">Research &amp; Audits</span>
+            <h3>Multi-Domain Keyword Strategy</h3>
+            <p>Completed search volume analysis and blog ideation across beautyvillageaccessories.com, digitalxkochi.com, and iidmgroup.com.</p>
+          </article>
+
+          <article class="achievement-card reveal delay-1">
+            <span class="ach-year">Operations</span>
+            <h3>Structured SEO Sheet Systems</h3>
+            <p>Built scalable Google Sheets workflows for URL audits, task assignments, and product catalog tracking across active client accounts.</p>
+          </article>
+
+          <article class="achievement-card reveal delay-2">
+            <span class="ach-year">Creative Media</span>
+            <h3>AI Reels &amp; Storyboarding</h3>
+            <p>Produced 9:16 vertical Reel concepts including the original Malayalam superhero narrative Minnal Veeran using AI-assisted storyboarding.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. FAQ (ACCORDION) ==================== -->
+    <section class="faq section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Common Questions</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What digital marketing services do you offer?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>I specialize in On-Page &amp; Technical SEO (including Yoast SEO and keyword research), Social Media Marketing (SMM &amp; Reels), Search &amp; Meta Ads (SEM), WordPress &amp; HTML web design, and promotional poster design.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you work with both local Kerala businesses and remote clients?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. I'm based in Kerala, India, and collaborate with local businesses (such as studios in Alappuzha and agencies in Kochi) as well as remote clients across India and beyond.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do you handle SEO for large product catalogs?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>I organize every URL in structured Google Sheets audit trackers, standardize H1 tags and clean URL slugs, optimize Yoast SEO metadata, and add technical specifications and buyer-focused FAQs per product.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can you build a custom website or update an existing WordPress site?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Both. I can build lightweight, responsive HTML/CSS/JS websites from scratch or optimize and manage content, landing pages, and SEO plugins on WordPress.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How can we start a project together?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Use the contact form below—it sends your project details directly to my WhatsApp (+91 79079 16742) so we can discuss your goals, timeline, and scope right away.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CONTACT (WHATSAPP INTEGRATION) ==================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <span class="section-kicker">Let's Collaborate</span>
+            <h2 class="section-title">Ready to Grow Your Digital Presence?</h2>
+            <p>Share your website, campaign goal, or design idea. Submitting this form opens WhatsApp with your message pre-filled for an instant conversation.</p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-label">WhatsApp / Phone</span>
+                <a href="tel:+917907916742" class="contact-val">+91 79079 16742</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Location</span>
+                <span class="contact-val">Kerala, India</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Availability</span>
+                <span class="contact-val">Freelance &amp; Consulting</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="whatsappForm" novalidate>
+            <div class="form-group">
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" name="clientName" placeholder="e.g. Rahul Menon" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientService">Service Needed</label>
+              <select id="clientService" name="clientService" required>
+                <option value="SEO & Keyword Research">SEO &amp; Keyword Research</option>
+                <option value="Social Media Marketing (SMM)">Social Media Marketing (SMM)</option>
+                <option value="Meta / Google Ads (SEM)">Meta / Google Ads (SEM)</option>
+                <option value="WordPress / HTML Website">WordPress / HTML Website</option>
+                <option value="Poster & Creative Design">Poster &amp; Creative Design</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="clientMessage">Project Details</label>
+              <textarea id="clientMessage" name="clientMessage" rows="4" placeholder="Tell me about your business, website, or campaign goals..." required></textarea>
+            </div>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-gold btn-full">
+              <span>Send Inquiry via WhatsApp</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 10. FOOTER ==================== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="brand-monogram">AP</span>
+          <span class="brand-text">Ayyappan PM</span>
+        </a>
+        <p>Digital Marketing &amp; SEO Specialist in Kerala, India. Helping brands rank higher, convert smarter, and stand out visually.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-connect">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://wa.me/917907916742" target="_blank" rel="noopener noreferrer">WhatsApp: +91 79079 16742</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Ayyappan PM. All rights reserved.</p>
+      <a href="#hero" class="back-to-top" aria-label="Back to top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Separate JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
